@@ -40,7 +40,7 @@
     "spec:download": "node --import tsx scripts/download-spec.ts"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "sharp": "0.35.6",
     "zod": "4.6.7"
   },
