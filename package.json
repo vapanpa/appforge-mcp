@@ -1,0 +1,54 @@
+{
+  "name": "appforge-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Swiss army knife MCP server for the App Store: ship, App Review, TestFlight, the full App Store Connect API and Apple icons.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vapanpa/appforge-mcp.git"
+  },
+  "homepage": "https://github.com/vapanpa/appforge-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/vapanpa/appforge-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "app-store-connect",
+    "app-store",
+    "testflight",
+    "ios",
+    "expo",
+    "react-native",
+    "app-review",
+    "claude"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "bin": {
+    "appforge-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc && chmod +x dist/index.js",
+    "test": "vitest run && npm run check:secrets",
+    "check:secrets": "node --import tsx scripts/check-secrets.ts",
+    "catalog": "node --import tsx scripts/build-catalog.ts",
+    "spec:download": "node --import tsx scripts/download-spec.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "sharp": "0.35.6",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "ajv": "8.20.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  }
+}

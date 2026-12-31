@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/vapanpa/appforge-mcp/security/advisories/new
+    about: Anything that could leak a key, skip a confirmation or redirect an upload. Please do not open a public issue.

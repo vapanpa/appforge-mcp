@@ -1,0 +1,26 @@
+name: Feature request
+description: Something appforge should do, or do with less asking
+labels: [enhancement]
+body:
+  - type: textarea
+    id: job
+    attributes:
+      label: What are you trying to get done?
+      description: The job, not the solution. For example "move a build from one TestFlight group to another".
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: In App Store Connect, with `asc_call`, or not at all
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like instead?
+  - type: dropdown
+    id: effect
+    attributes:
+      label: Does it change anything other people can see?
+      description: This decides whether it needs a preview and a confirmation
+      options: ["No, it only reads", "It changes a draft", "Yes, it goes live or reaches people", "Not sure"]

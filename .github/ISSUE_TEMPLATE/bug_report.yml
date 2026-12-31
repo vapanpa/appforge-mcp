@@ -1,0 +1,58 @@
+name: Bug report
+description: Something did the wrong thing, or Apple refused a request appforge sent
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before posting, remove key IDs, issuer IDs, tokens, email addresses and anything else private from what you paste. Apple's request ID (shown as `[request ...]`) is safe to include.
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      description: The tool that was called, such as `ship` or `release_submit`
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened
+      description: The message or result you got, word for word
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: state
+    attributes:
+      label: State of the app in App Store Connect
+      description: For example "version 1.2 rejected, build 42 attached, first release". Most bugs come from a state the tests do not cover.
+  - type: dropdown
+    id: key
+    attributes:
+      label: Kind of key
+      options: [Team key, Individual key, Not sure]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: appforge version or commit
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Node.js version, operating system and MCP client
+      placeholder: Node 24.3, macOS 26, Claude Code
+  - type: checkboxes
+    id: private
+    attributes:
+      label: Private details
+      options:
+        - label: I removed keys, key IDs, issuer IDs, tokens and email addresses from this report
+          required: true
